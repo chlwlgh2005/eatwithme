@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="함께먹기 모집 종료 후 참여자 전용 채팅 공간">
+  <title>찾아가람 - 함께먹기 채팅</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="main-content chat-main">
+    <section class="page-hero chat-hero">
+      <div class="container">
+        <h1 class="page-title">함께먹기 채팅</h1>
+        <p class="page-subtitle">
+          모집글을 통해 연결된 사람들과 전용 채팅방에서 일정을 마무리해보세요.
+        </p>
+      </div>
+    </section>
+
+    <section class="chat-section">
+      <div class="container">
+        <article class="chat-room-card" aria-live="polite">
+          <header class="chat-room-header">
+            <div>
+              <p class="card-kicker">채팅방 정보</p>
+              <h2 id="chat-room-title">채팅방을 불러오는 중...</h2>
+              <p id="chat-room-meta" class="chat-room-meta"></p>
+            </div>
+            <div class="chat-room-status">
+              <span id="chat-room-badge" class="post-status active">진행</span>
+            </div>
+          </header>
+
+          <div id="chat-room-alert" class="chat-room-alert" role="alert" hidden></div>
+
+          <div id="chat-messages" class="chat-messages" aria-live="polite">
+            <p class="chat-placeholder">채팅 메시지를 불러오는 중입니다...</p>
+          </div>
+
+          <form id="chat-form" class="chat-form" autocomplete="off">
+            <textarea id="chat-input" rows="2" placeholder="메시지를 입력하세요" required></textarea>
+            <div class="chat-form-actions">
+              <button type="submit" class="btn-modern btn-modern-primary">전송</button>
+            </div>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Auth Modal -->
+  <div id="auth-modal" class="auth-modal" role="dialog" aria-labelledby="auth-mode-text" aria-hidden="true">
+    <div class="auth-modal-backdrop"></div>
+    <div class="auth-modal-content">
+      <button class="auth-modal-close" aria-label="모달 닫기">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="auth-modal-header">
+        <h2 id="auth-mode-text" class="auth-modal-title">로그인</h2>
+        <p class="auth-modal-subtitle">찾아가람에 오신 것을 환영합니다</p>
+      </div>
+      <form class="auth-form" onsubmit="event.preventDefault();">
+        <div class="form-group">
+          <label for="auth-email" class="form-label">이메일</label>
+          <input 
+            type="email" 
+            id="auth-email" 
+            class="form-input-modern" 
+            required
+            autocomplete="email"
+            aria-required="true"
+            placeholder="이메일을 입력하세요"
+          >
+        </div>
+        <div class="form-group">
+          <label for="auth-password" class="form-label">비밀번호</label>
+          <input 
+            type="password" 
+            id="auth-password" 
+            class="form-input-modern" 
+            required
+            autocomplete="current-password"
+            aria-required="true"
+            placeholder="비밀번호를 입력하세요"
+          >
+        </div>
+        <div id="auth-error" class="auth-error-modern" role="alert" aria-live="polite"></div>
+        <button type="submit" id="auth-submit-button" class="btn-modern btn-modern-primary btn-modern-block">로그인</button>
+        <button type="button" id="auth-toggle-mode" class="btn-modern btn-modern-link" data-mode="signup">
+          계정이 없으신가요? <strong>회원가입</strong>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="layout.js"></script>
+  <script type="module" src="chat.js"></script>
+</body>
+</html>
+

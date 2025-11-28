@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="찾아가람 - 빛가람동 카페 지도 페이지">
+  <title>찾아가람 - 지도</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="main-content map-main">
+    <section class="map-hero">
+      <div class="container">
+        <h1 class="page-title">지도에서 보기</h1>
+        <p class="page-subtitle">빛가람동 카페와 디저트 매장을 지도에서 한눈에 확인해보세요.</p>
+      </div>
+    </section>
+
+    <section class="map-section">
+      <div class="container">
+        <div class="map-layout">
+          <div class="map-sidebar">
+            <div class="map-search-bar">
+              <span class="search-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <path d="m21 21-4.35-4.35"></path>
+                </svg>
+              </span>
+              <input
+                type="text"
+                class="search-input-hero"
+                placeholder="카페명 또는 메뉴명으로 검색 (예: 시도시도, 아메리카노)"
+                aria-label="지도 검색"
+              >
+            </div>
+            <div class="map-hint">
+              <p>⚠️ 데모 버전에서는 실제 지도 대신 카페 리스트만 제공됩니다.</p>
+              <p>향후 Naver Map / KakaoMap 연동을 통해 실제 위치 기반 서비스로 확장될 예정입니다.</p>
+            </div>
+          </div>
+          <div id="map-container" class="map-container">
+            <div id="map" style="width: 100%; height: 600px; border-radius: var(--radius-lg);"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="layout.js"></script>
+  <script type="module" src="map.js"></script>
+</body>
+</html>
+
+

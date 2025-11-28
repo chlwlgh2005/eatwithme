@@ -1,0 +1,1897 @@
+[
+  {
+    "cafe_id": "cafe-시도시도",
+    "menu_name": "스페셜티 라떼",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-시도시도",
+    "menu_name": "소금키",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-시도시도",
+    "menu_name": "피스타치옹",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-시도시도",
+    "menu_name": "땡모반",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-시도시도",
+    "menu_name": "토마토바질에이드",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-시도시도",
+    "menu_name": "끌라시크 딸기",
+    "price": 7300.0
+  },
+  {
+    "cafe_id": "cafe-시도시도",
+    "menu_name": "우유 소금빵",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-시도시도",
+    "menu_name": "크림치즈갈릭소금빵",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-시도시도",
+    "menu_name": "마들렌",
+    "price": 3000.0
+  },
+  {
+    "cafe_id": "cafe-시도시도",
+    "menu_name": "수박라떼",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-시도시도",
+    "menu_name": "밀크티",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-시도시도",
+    "menu_name": "TWG 얼그레이 자몽",
+    "price": 7000.0
+  },
+  {
+    "cafe_id": "cafe-시도시도",
+    "menu_name": "마틸다의 크리스마스",
+    "price": 7500.0
+  },
+  {
+    "cafe_id": "cafe-시도시도",
+    "menu_name": "아메리카노(원두 선택 가능)",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-시도시도",
+    "menu_name": "디카페인",
+    "price": 3800.0
+  },
+  {
+    "cafe_id": "cafe-인스틸",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-gt커피나주혁신점",
+    "menu_name": "GT 시그니처라떼",
+    "price": 6500.0
+  },
+  {
+    "cafe_id": "cafe-gt커피나주혁신점",
+    "menu_name": "누네띠네 크로와상",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-gt커피나주혁신점",
+    "menu_name": "바나가토",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-gt커피나주혁신점",
+    "menu_name": "자두스무디",
+    "price": 6500.0
+  },
+  {
+    "cafe_id": "cafe-gt커피나주혁신점",
+    "menu_name": "버터바",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-gt커피나주혁신점",
+    "menu_name": "콜드브루 라떼",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-gt커피나주혁신점",
+    "menu_name": "더블샷 스무디",
+    "price": 6500.0
+  },
+  {
+    "cafe_id": "cafe-gt커피나주혁신점",
+    "menu_name": "동윤영",
+    "price": 7000.0
+  },
+  {
+    "cafe_id": "cafe-gt커피나주혁신점",
+    "menu_name": "바나나브륄레라떼",
+    "price": 6500.0
+  },
+  {
+    "cafe_id": "cafe-gt커피나주혁신점",
+    "menu_name": "로투스그레이",
+    "price": 6500.0
+  },
+  {
+    "cafe_id": "cafe-gt커피나주혁신점",
+    "menu_name": "오레오그레이",
+    "price": 6500.0
+  },
+  {
+    "cafe_id": "cafe-gt커피나주혁신점",
+    "menu_name": "마틸다 초코케이크",
+    "price": 6800.0
+  },
+  {
+    "cafe_id": "cafe-gt커피나주혁신점",
+    "menu_name": "딸기생크림케이크(시즌)",
+    "price": 7800.0
+  },
+  {
+    "cafe_id": "cafe-gt커피나주혁신점",
+    "menu_name": "빅토리아 케이크",
+    "price": 7400.0
+  },
+  {
+    "cafe_id": "cafe-gt커피나주혁신점",
+    "menu_name": "티그래",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스2nd",
+    "menu_name": "헤일로 크림라떼",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스2nd",
+    "menu_name": "시즌과일 조각케이크",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스2nd",
+    "menu_name": "브루잉 커피",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스2nd",
+    "menu_name": "아메리카노",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스2nd",
+    "menu_name": "라떼",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스2nd",
+    "menu_name": "햇님티 별님티",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스2nd",
+    "menu_name": "써니라떼",
+    "price": 5500.0
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스2nd",
+    "menu_name": "에이드 (레몬/자몽)",
+    "price": 5500.0
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스2nd",
+    "menu_name": "쉐이크",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스2nd",
+    "menu_name": "샤인머스켓 케이크",
+    "price": 7500.0
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스2nd",
+    "menu_name": "휘낭시에",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스2nd",
+    "menu_name": "르뱅쿠키",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스2nd",
+    "menu_name": "파운드 케이크",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-던킨나주혁신점",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-심할머니안흥찐빵만두나주혁신점",
+    "menu_name": "미숫가루",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-심할머니안흥찐빵만두나주혁신점",
+    "menu_name": "옥수수만두",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-심할머니안흥찐빵만두나주혁신점",
+    "menu_name": "옛날손찐빵",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-심할머니안흥찐빵만두나주혁신점",
+    "menu_name": "옥수수찐빵",
+    "price": 7000.0
+  },
+  {
+    "cafe_id": "cafe-심할머니안흥찐빵만두나주혁신점",
+    "menu_name": "고기만두",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-심할머니안흥찐빵만두나주혁신점",
+    "menu_name": "김치만두",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-심할머니안흥찐빵만두나주혁신점",
+    "menu_name": "갈비만두",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-심할머니안흥찐빵만두나주혁신점",
+    "menu_name": "새우만두",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-심할머니안흥찐빵만두나주혁신점",
+    "menu_name": "아메리카노(HOT/ICE)",
+    "price": 1500.0
+  },
+  {
+    "cafe_id": "cafe-심할머니안흥찐빵만두나주혁신점",
+    "menu_name": "식혜",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-유기농빵비스토리",
+    "menu_name": "유기농빵",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-몽파리",
+    "menu_name": "크런치 베리 뮤즐리 쿠키",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-몽파리",
+    "menu_name": "피낭시에 6종 선물세트",
+    "price": 20500.0
+  },
+  {
+    "cafe_id": "cafe-몽파리",
+    "menu_name": "피낭시에 7종 선물세트",
+    "price": 24000.0
+  },
+  {
+    "cafe_id": "cafe-몽파리",
+    "menu_name": "피낭시에 14입 선물세트",
+    "price": 48000.0
+  },
+  {
+    "cafe_id": "cafe-몽파리",
+    "menu_name": "피낭시에 15입 선물세트(단일메뉴)",
+    "price": 52500.0
+  },
+  {
+    "cafe_id": "cafe-몽파리",
+    "menu_name": "피낭시에 피스타치오쇼콜라",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-몽파리",
+    "menu_name": "피낭시에 다크쇼콜라",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-몽파리",
+    "menu_name": "피낭시에 라즈베리쇼콜라",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-몽파리",
+    "menu_name": "피낭시에 유자쇼콜라",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-몽파리",
+    "menu_name": "피낭시에 무화과크림치즈",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-몽파리",
+    "menu_name": "피낭시에 프랑스꽃소금초코",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-몽파리",
+    "menu_name": "피낭시에 메이플마카다미아",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-몽파리",
+    "menu_name": "피낭시에 메이플피칸",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-몽파리",
+    "menu_name": "피낭시에 오렌지",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-몽파리",
+    "menu_name": "피낭시에 클래식",
+    "price": 3000.0
+  },
+  {
+    "cafe_id": "cafe-에브리원카페",
+    "menu_name": "이탈리아 수제 젤라또",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-에브리원카페",
+    "menu_name": "아메리카노",
+    "price": 2500.0
+  },
+  {
+    "cafe_id": "cafe-나주커피나주혁신점",
+    "menu_name": "아메리카노",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-나주커피나주혁신점",
+    "menu_name": "브라운슈페너",
+    "price": 5800.0
+  },
+  {
+    "cafe_id": "cafe-나주커피나주혁신점",
+    "menu_name": "헤이즐넛라떼",
+    "price": 4300.0
+  },
+  {
+    "cafe_id": "cafe-나주커피나주혁신점",
+    "menu_name": "아인슈페너",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-나주커피나주혁신점",
+    "menu_name": "초코라떼",
+    "price": 4800.0
+  },
+  {
+    "cafe_id": "cafe-나주커피나주혁신점",
+    "menu_name": "고구마라떼",
+    "price": 4800.0
+  },
+  {
+    "cafe_id": "cafe-나주커피나주혁신점",
+    "menu_name": "딸기쥬스",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-나주커피나주혁신점",
+    "menu_name": "딸기요거트스무디",
+    "price": 5800.0
+  },
+  {
+    "cafe_id": "cafe-나주커피나주혁신점",
+    "menu_name": "수제 자몽에이드",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-나주커피나주혁신점",
+    "menu_name": "루이보스",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-나주커피나주혁신점",
+    "menu_name": "수제허니레몬티",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-나주커피나주혁신점",
+    "menu_name": "소금빵",
+    "price": 3000.0
+  },
+  {
+    "cafe_id": "cafe-나주커피나주혁신점",
+    "menu_name": "깨순이",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-나주커피나주혁신점",
+    "menu_name": "빨미까레",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-나주커피나주혁신점",
+    "menu_name": "바스크끼리치즈케이크",
+    "price": 6500.0
+  },
+  {
+    "cafe_id": "cafe-에그카페빛가람점",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-가람카페",
+    "menu_name": "메이플피칸 마들렌",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-가람카페",
+    "menu_name": "실타래 딸기 빙수",
+    "price": 14900.0
+  },
+  {
+    "cafe_id": "cafe-가람카페",
+    "menu_name": "아메리카노",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-가람카페",
+    "menu_name": "생과일 수박주스",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-가람카페",
+    "menu_name": "무화과크림치즈 마들렌",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-가람카페",
+    "menu_name": "솔티드카라멜 마들렌",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-가람카페",
+    "menu_name": "코코넛 마들렌",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-가람카페",
+    "menu_name": "소금초코 마들렌",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-가람카페",
+    "menu_name": "애플크럼블 마들렌",
+    "price": 3000.0
+  },
+  {
+    "cafe_id": "cafe-가람카페",
+    "menu_name": "쑥인절미가루 마들렌",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-가람카페",
+    "menu_name": "실타래 소다 빙수",
+    "price": 14900.0
+  },
+  {
+    "cafe_id": "cafe-가람카페",
+    "menu_name": "실타래 블부베리 빙수",
+    "price": 14900.0
+  },
+  {
+    "cafe_id": "cafe-가람카페",
+    "menu_name": "실타래 망고빙수",
+    "price": 12900.0
+  },
+  {
+    "cafe_id": "cafe-가람카페",
+    "menu_name": "실타래 녹차빙수",
+    "price": 12900.0
+  },
+  {
+    "cafe_id": "cafe-가람카페",
+    "menu_name": "실타래 커피빙수",
+    "price": 12900.0
+  },
+  {
+    "cafe_id": "cafe-어컵오브어데이",
+    "menu_name": "[백악관 크래커] 레인코스트 크리스프",
+    "price": 7500.0
+  },
+  {
+    "cafe_id": "cafe-어컵오브어데이",
+    "menu_name": "고메버터 소금빵",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-어컵오브어데이",
+    "menu_name": "쌀소금빵",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-어컵오브어데이",
+    "menu_name": "팥앙금소금빵",
+    "price": 3800.0
+  },
+  {
+    "cafe_id": "cafe-어컵오브어데이",
+    "menu_name": "바질 소금빵",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-어컵오브어데이",
+    "menu_name": "먹물 체다치즈 소금빵",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-어컵오브어데이",
+    "menu_name": "오징어 먹물 소금빵",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-어컵오브어데이",
+    "menu_name": "초코마들렌",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-어컵오브어데이",
+    "menu_name": "레몬마들렌",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-어컵오브어데이",
+    "menu_name": "유자마들렌",
+    "price": 3700.0
+  },
+  {
+    "cafe_id": "cafe-어컵오브어데이",
+    "menu_name": "아몬드 비스코티",
+    "price": 2500.0
+  },
+  {
+    "cafe_id": "cafe-어컵오브어데이",
+    "menu_name": "초코 비스코티",
+    "price": 2800.0
+  },
+  {
+    "cafe_id": "cafe-어컵오브어데이",
+    "menu_name": "코코넛큐브스콘",
+    "price": 3000.0
+  },
+  {
+    "cafe_id": "cafe-어컵오브어데이",
+    "menu_name": "코코넛스콘",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-어컵오브어데이",
+    "menu_name": "바닐라 빈 카페라떼",
+    "price": 5500.0
+  },
+  {
+    "cafe_id": "cafe-더블랑뜨",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-뮤직온에어",
+    "menu_name": "카페라떼",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-뮤직온에어",
+    "menu_name": "아메리카노",
+    "price": 3000.0
+  },
+  {
+    "cafe_id": "cafe-달쥬프룻",
+    "menu_name": "아보카도커피",
+    "price": 8000.0
+  },
+  {
+    "cafe_id": "cafe-달쥬프룻",
+    "menu_name": "아메리카노",
+    "price": 3000.0
+  },
+  {
+    "cafe_id": "cafe-달쥬프룻",
+    "menu_name": "과일쥬스",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-달쥬프룻",
+    "menu_name": "수제 생딸기요거트",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-달쥬프룻",
+    "menu_name": "수제 생딸기우유",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-달쥬프룻",
+    "menu_name": "컷팅과일",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-달쥬프룻",
+    "menu_name": "생과일모듬 화채",
+    "price": 22000.0
+  },
+  {
+    "cafe_id": "cafe-달쥬프룻",
+    "menu_name": "모듬과일",
+    "price": 9500.0
+  },
+  {
+    "cafe_id": "cafe-달쥬프룻",
+    "menu_name": "돌체라떼",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-달쥬프룻",
+    "menu_name": "수제 생딸기커피",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-달쥬프룻",
+    "menu_name": "컵과일 및 과일도시락",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-봄봄전남나주혁신점",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-하이그릭",
+    "menu_name": "그릭요거트 100g (플레인)",
+    "price": 3800.0
+  },
+  {
+    "cafe_id": "cafe-하이그릭",
+    "menu_name": "병요거트 280g",
+    "price": 4200.0
+  },
+  {
+    "cafe_id": "cafe-하이그릭",
+    "menu_name": "병요거트 (160g)",
+    "price": 2700.0
+  },
+  {
+    "cafe_id": "cafe-하이그릭",
+    "menu_name": "아메리카노",
+    "price": 2900.0
+  },
+  {
+    "cafe_id": "cafe-하이그릭",
+    "menu_name": "카페 라떼",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-하이그릭",
+    "menu_name": "바닐라빈 라떼",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-하이그릭",
+    "menu_name": "카라멜 마끼아또",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-하이그릭",
+    "menu_name": "돌체 라떼",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-하이그릭",
+    "menu_name": "아인슈페너 (ICE)",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-하이그릭",
+    "menu_name": "복숭아 아이스티",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-하이그릭",
+    "menu_name": "샷 추가(아샷추)",
+    "price": 1000.0
+  },
+  {
+    "cafe_id": "cafe-하이그릭",
+    "menu_name": "딸기 라떼",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-하이그릭",
+    "menu_name": "뱅쇼",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-하이그릭",
+    "menu_name": "녹차 라떼",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-하이그릭",
+    "menu_name": "초콜릿 라떼",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-컴포즈커피나주혁신한빛로점",
+    "menu_name": "아메리카노",
+    "price": 1500.0
+  },
+  {
+    "cafe_id": "cafe-awesome",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-카페소감나주미술관",
+    "menu_name": "소감 라떼",
+    "price": 7000.0
+  },
+  {
+    "cafe_id": "cafe-카페소감나주미술관",
+    "menu_name": "홍시 아이스크림",
+    "price": 7000.0
+  },
+  {
+    "cafe_id": "cafe-카페소감나주미술관",
+    "menu_name": "소감 눈꽃빙수",
+    "price": 19000.0
+  },
+  {
+    "cafe_id": "cafe-카페소감나주미술관",
+    "menu_name": "소감 수제피자",
+    "price": 25000.0
+  },
+  {
+    "cafe_id": "cafe-카페소감나주미술관",
+    "menu_name": "자몽루이보스에이드",
+    "price": 7000.0
+  },
+  {
+    "cafe_id": "cafe-카페소감나주미술관",
+    "menu_name": "오란다",
+    "price": 3000.0
+  },
+  {
+    "cafe_id": "cafe-카페소감나주미술관",
+    "menu_name": "에그타르트",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-소로커피로스터스",
+    "menu_name": "자두베리샤베트",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-소로커피로스터스",
+    "menu_name": "골드망고샤베트라떼",
+    "price": 6500.0
+  },
+  {
+    "cafe_id": "cafe-소로커피로스터스",
+    "menu_name": "아인슈페너",
+    "price": 5500.0
+  },
+  {
+    "cafe_id": "cafe-소로커피로스터스",
+    "menu_name": "티그레",
+    "price": 3200.0
+  },
+  {
+    "cafe_id": "cafe-소로커피로스터스",
+    "menu_name": "에그스콘",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-소로커피로스터스",
+    "menu_name": "아메리카노",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-소로커피로스터스",
+    "menu_name": "뱅쇼",
+    "price": 6500.0
+  },
+  {
+    "cafe_id": "cafe-소로커피로스터스",
+    "menu_name": "대파잠봉샌드위치",
+    "price": 14900.0
+  },
+  {
+    "cafe_id": "cafe-소로커피로스터스",
+    "menu_name": "올리브 타프나드 타르틴",
+    "price": 15900.0
+  },
+  {
+    "cafe_id": "cafe-소로커피로스터스",
+    "menu_name": "아포가토",
+    "price": 6500.0
+  },
+  {
+    "cafe_id": "cafe-소로커피로스터스",
+    "menu_name": "한입쿠키 1통",
+    "price": 9500.0
+  },
+  {
+    "cafe_id": "cafe-소로커피로스터스",
+    "menu_name": "에스프레소 콘파냐",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-소로커피로스터스",
+    "menu_name": "카페모카",
+    "price": 5500.0
+  },
+  {
+    "cafe_id": "cafe-소로커피로스터스",
+    "menu_name": "말차라떼",
+    "price": 5500.0
+  },
+  {
+    "cafe_id": "cafe-소로커피로스터스",
+    "menu_name": "블루레몬에이드",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-베즐리한전본사점",
+    "menu_name": "시즌메뉴",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-즐겨찾기과일가게",
+    "menu_name": "애플청포도",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-즐겨찾기과일가게",
+    "menu_name": "복숭아",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-즐겨찾기과일가게",
+    "menu_name": "과일바구니(대형)",
+    "price": 100000.0
+  },
+  {
+    "cafe_id": "cafe-즐겨찾기과일가게",
+    "menu_name": "수박",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-즐겨찾기과일가게",
+    "menu_name": "명절선물세트",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-즐겨찾기과일가게",
+    "menu_name": "아메리카노",
+    "price": 2900.0
+  },
+  {
+    "cafe_id": "cafe-즐겨찾기과일가게",
+    "menu_name": "씨없는 적포도",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-즐겨찾기과일가게",
+    "menu_name": "컵과일 대5.2, 소3.8",
+    "price": 5200.0
+  },
+  {
+    "cafe_id": "cafe-즐겨찾기과일가게",
+    "menu_name": "과일바구니",
+    "price": 70000.0
+  },
+  {
+    "cafe_id": "cafe-즐겨찾기과일가게",
+    "menu_name": "프리미엄 추석선물세트",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-파리바게뜨나주빛가람점",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-라온스터디카페나주빛가람점",
+    "menu_name": "(할인) 100시간권",
+    "price": 79000.0
+  },
+  {
+    "cafe_id": "cafe-라온스터디카페나주빛가람점",
+    "menu_name": "(할인) 4주 자유석기간권",
+    "price": 89000.0
+  },
+  {
+    "cafe_id": "cafe-라온스터디카페나주빛가람점",
+    "menu_name": "4주 고정석 지정석",
+    "price": 120000.0
+  },
+  {
+    "cafe_id": "cafe-라온스터디카페나주빛가람점",
+    "menu_name": "(할인) 8주 자유석기간권",
+    "price": 170000.0
+  },
+  {
+    "cafe_id": "cafe-라온스터디카페나주빛가람점",
+    "menu_name": "당일 종일권",
+    "price": 12000.0
+  },
+  {
+    "cafe_id": "cafe-샘하우스",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스스마트파크점",
+    "menu_name": "헤일로 크림라떼",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스스마트파크점",
+    "menu_name": "시즌과일 조각케이크",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스스마트파크점",
+    "menu_name": "브루잉 커피",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스스마트파크점",
+    "menu_name": "아메리카노",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스스마트파크점",
+    "menu_name": "라떼",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스스마트파크점",
+    "menu_name": "햇님티 별님티",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스스마트파크점",
+    "menu_name": "써니라떼",
+    "price": 5500.0
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스스마트파크점",
+    "menu_name": "에이드 (레몬/자몽)",
+    "price": 5500.0
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스스마트파크점",
+    "menu_name": "쉐이크",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스스마트파크점",
+    "menu_name": "샤인머스켓 케이크",
+    "price": 7500.0
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스스마트파크점",
+    "menu_name": "휘낭시에",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스스마트파크점",
+    "menu_name": "르뱅쿠키",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-헤일로로스터스스마트파크점",
+    "menu_name": "파운드 케이크",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-헤이키커피나주혁신점",
+    "menu_name": "딥바닐라라떼",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-헤이키커피나주혁신점",
+    "menu_name": "밀키라떼",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-헤이키커피나주혁신점",
+    "menu_name": "[헤이-빙] 옛날팥빙수",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-헤이키커피나주혁신점",
+    "menu_name": "[헤이-빙] 말차팥빙수",
+    "price": 4900.0
+  },
+  {
+    "cafe_id": "cafe-헤이키커피나주혁신점",
+    "menu_name": "[헤이-빙] 망고코코넛빙수",
+    "price": 4900.0
+  },
+  {
+    "cafe_id": "cafe-헤이키커피나주혁신점",
+    "menu_name": "아메리카노",
+    "price": 2000.0
+  },
+  {
+    "cafe_id": "cafe-헤이키커피나주혁신점",
+    "menu_name": "1리터아메리카노(Only ICE)",
+    "price": 3800.0
+  },
+  {
+    "cafe_id": "cafe-헤이키커피나주혁신점",
+    "menu_name": "카페라떼",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-헤이키커피나주혁신점",
+    "menu_name": "오트라떼",
+    "price": 4300.0
+  },
+  {
+    "cafe_id": "cafe-헤이키커피나주혁신점",
+    "menu_name": "헤이즐넛라떼",
+    "price": 4300.0
+  },
+  {
+    "cafe_id": "cafe-헤이키커피나주혁신점",
+    "menu_name": "딥카라멜라떼",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-헤이키커피나주혁신점",
+    "menu_name": "딥카페모카",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-헤이키커피나주혁신점",
+    "menu_name": "바나나라떼 (Only ICE)",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-헤이키커피나주혁신점",
+    "menu_name": "아샷추",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-헤이키커피나주혁신점",
+    "menu_name": "아샷추 1L",
+    "price": 5800.0
+  },
+  {
+    "cafe_id": "cafe-켈리토스트카페나주혁신도시점",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-케이크좋아해",
+    "menu_name": "곰돌이마들렌케이크",
+    "price": 36000.0
+  },
+  {
+    "cafe_id": "cafe-케이크좋아해",
+    "menu_name": "답례(마들렌.티그레.쿠키2)",
+    "price": 5300.0
+  },
+  {
+    "cafe_id": "cafe-케이크좋아해",
+    "menu_name": "답례(마들렌2.티그레.쿠키3)",
+    "price": 7200.0
+  },
+  {
+    "cafe_id": "cafe-케이크좋아해",
+    "menu_name": "곰돌이마들렌.사과주스.쿠키3",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-케이크좋아해",
+    "menu_name": "곰한송이",
+    "price": 3300.0
+  },
+  {
+    "cafe_id": "cafe-케이크좋아해",
+    "menu_name": "답례(마들렌2)",
+    "price": 3700.0
+  },
+  {
+    "cafe_id": "cafe-케이크좋아해",
+    "menu_name": "구움과자세트",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-케이크좋아해",
+    "menu_name": "미니홀케이크",
+    "price": 26000.0
+  },
+  {
+    "cafe_id": "cafe-케이크좋아해",
+    "menu_name": "딸기우유케이크(1호)",
+    "price": 43000.0
+  },
+  {
+    "cafe_id": "cafe-케이크좋아해",
+    "menu_name": "딸기초코케이크(1호)",
+    "price": 43000.0
+  },
+  {
+    "cafe_id": "cafe-케이크좋아해",
+    "menu_name": "블루베리케이크(1호)",
+    "price": 40000.0
+  },
+  {
+    "cafe_id": "cafe-케이크좋아해",
+    "menu_name": "후르츠우유케이크(1호)",
+    "price": 43000.0
+  },
+  {
+    "cafe_id": "cafe-케이크좋아해",
+    "menu_name": "쑥인절미케이크(1호)",
+    "price": 42000.0
+  },
+  {
+    "cafe_id": "cafe-케이크좋아해",
+    "menu_name": "초코크런치케이크(1호)",
+    "price": 42000.0
+  },
+  {
+    "cafe_id": "cafe-케이크좋아해",
+    "menu_name": "초코우유크런치케이크(1호)",
+    "price": 42000.0
+  },
+  {
+    "cafe_id": "cafe-데이앤나잇2nd",
+    "menu_name": "뱅쇼",
+    "price": 8500.0
+  },
+  {
+    "cafe_id": "cafe-데이앤나잇2nd",
+    "menu_name": "수제 바닐라빈 라떼",
+    "price": 7500.0
+  },
+  {
+    "cafe_id": "cafe-데이앤나잇2nd",
+    "menu_name": "우유 빙수",
+    "price": 18000.0
+  },
+  {
+    "cafe_id": "cafe-데이앤나잇2nd",
+    "menu_name": "버섯 크림 파스타",
+    "price": 20000.0
+  },
+  {
+    "cafe_id": "cafe-데이앤나잇2nd",
+    "menu_name": "한우 차돌 들깨 파스타",
+    "price": 20000.0
+  },
+  {
+    "cafe_id": "cafe-데이앤나잇2nd",
+    "menu_name": "리코타 치즈 샐러드",
+    "price": 17000.0
+  },
+  {
+    "cafe_id": "cafe-데이앤나잇2nd",
+    "menu_name": "부라타 치즈 샐러드",
+    "price": 18000.0
+  },
+  {
+    "cafe_id": "cafe-데이앤나잇2nd",
+    "menu_name": "콰트로 포르마지",
+    "price": 20000.0
+  },
+  {
+    "cafe_id": "cafe-데이앤나잇2nd",
+    "menu_name": "마르게리타",
+    "price": 18000.0
+  },
+  {
+    "cafe_id": "cafe-데이앤나잇2nd",
+    "menu_name": "아메리카노",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-쥬땜므마담",
+    "menu_name": "에프터눈 티파티 A코스",
+    "price": 32000.0
+  },
+  {
+    "cafe_id": "cafe-쥬땜므마담",
+    "menu_name": "에프터눈 티파티 B코스",
+    "price": 25000.0
+  },
+  {
+    "cafe_id": "cafe-쥬땜므마담",
+    "menu_name": "Tea",
+    "price": 8000.0
+  },
+  {
+    "cafe_id": "cafe-쥬땜므마담",
+    "menu_name": "샐러드",
+    "price": 18000.0
+  },
+  {
+    "cafe_id": "cafe-쥬땜므마담",
+    "menu_name": "말 홍차 = 말차 + 홍차",
+    "price": 18000.0
+  },
+  {
+    "cafe_id": "cafe-쥬땜므마담",
+    "menu_name": "청 홍차 = 청차 + 홍차",
+    "price": 18000.0
+  },
+  {
+    "cafe_id": "cafe-쥬땜므마담",
+    "menu_name": "티 수업",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-쥬땜므마담",
+    "menu_name": "티푸드 수업",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-이름없음",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-비바모던",
+    "menu_name": "연유 인절미 크로플",
+    "price": 5300.0
+  },
+  {
+    "cafe_id": "cafe-비바모던",
+    "menu_name": "블루베리 크로플",
+    "price": 5800.0
+  },
+  {
+    "cafe_id": "cafe-비바모던",
+    "menu_name": "로투스 크로플",
+    "price": 4800.0
+  },
+  {
+    "cafe_id": "cafe-비바모던",
+    "menu_name": "오레오 크로플",
+    "price": 4800.0
+  },
+  {
+    "cafe_id": "cafe-비바모던",
+    "menu_name": "츄러스 크로플",
+    "price": 4800.0
+  },
+  {
+    "cafe_id": "cafe-비바모던",
+    "menu_name": "어니언 체다치즈 크로플",
+    "price": 4800.0
+  },
+  {
+    "cafe_id": "cafe-비바모던",
+    "menu_name": "플레인 크로플",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-비바모던",
+    "menu_name": "아메리카노",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-호수로김밥토스트커피",
+    "menu_name": "아메리카노",
+    "price": 2500.0
+  },
+  {
+    "cafe_id": "cafe-호수로김밥토스트커피",
+    "menu_name": "옛날토스트",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-호수로김밥토스트커피",
+    "menu_name": "묵은지김밥",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-호수로김밥토스트커피",
+    "menu_name": "호수로김밥",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-나우커피나주혁신점",
+    "menu_name": "아메리카노",
+    "price": 1400.0
+  },
+  {
+    "cafe_id": "cafe-나우커피나주혁신점",
+    "menu_name": "프리미엄 아메리카노",
+    "price": 1900.0
+  },
+  {
+    "cafe_id": "cafe-나우커피나주혁신점",
+    "menu_name": "카페라떼",
+    "price": 2500.0
+  },
+  {
+    "cafe_id": "cafe-나우커피나주혁신점",
+    "menu_name": "카페모카",
+    "price": 2500.0
+  },
+  {
+    "cafe_id": "cafe-나우커피나주혁신점",
+    "menu_name": "바닐라 카페라떼",
+    "price": 2500.0
+  },
+  {
+    "cafe_id": "cafe-나우커피나주혁신점",
+    "menu_name": "핫초코",
+    "price": 2500.0
+  },
+  {
+    "cafe_id": "cafe-나우커피나주혁신점",
+    "menu_name": "초코밀크",
+    "price": 2500.0
+  },
+  {
+    "cafe_id": "cafe-나우커피나주혁신점",
+    "menu_name": "핫도그",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-나우커피나주혁신점",
+    "menu_name": "아이스아메리카노",
+    "price": 1900.0
+  },
+  {
+    "cafe_id": "cafe-나우커피나주혁신점",
+    "menu_name": "프리이엄 아이스 아메리카노",
+    "price": 2300.0
+  },
+  {
+    "cafe_id": "cafe-나우커피나주혁신점",
+    "menu_name": "아이스 카페라떼",
+    "price": 2800.0
+  },
+  {
+    "cafe_id": "cafe-나우커피나주혁신점",
+    "menu_name": "아이스 바닐라 카페라떼",
+    "price": 2800.0
+  },
+  {
+    "cafe_id": "cafe-나우커피나주혁신점",
+    "menu_name": "아이스 초코",
+    "price": 2700.0
+  },
+  {
+    "cafe_id": "cafe-나우커피나주혁신점",
+    "menu_name": "복숭아 에이드",
+    "price": 2600.0
+  },
+  {
+    "cafe_id": "cafe-나우커피나주혁신점",
+    "menu_name": "레몬 에이드",
+    "price": 2600.0
+  },
+  {
+    "cafe_id": "cafe-파스쿠찌나주빚가람점",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-릴케의정원",
+    "menu_name": "카페라떼",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-릴케의정원",
+    "menu_name": "아메리카노",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-릴케의정원",
+    "menu_name": "에스프레소",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-릴케의정원",
+    "menu_name": "카푸치노",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-릴케의정원",
+    "menu_name": "카라멜마끼아또",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-릴케의정원",
+    "menu_name": "카페모카",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-릴케의정원",
+    "menu_name": "바닐라라떼",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-릴케의정원",
+    "menu_name": "레몬차",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-릴케의정원",
+    "menu_name": "자몽차",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-릴케의정원",
+    "menu_name": "생강차",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-릴케의정원",
+    "menu_name": "패션프룻",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-릴케의정원",
+    "menu_name": "대추인삼생강차",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-릴케의정원",
+    "menu_name": "고구마라떼",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-릴케의정원",
+    "menu_name": "초코라떼",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-릴케의정원",
+    "menu_name": "녹차라떼",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-플로우디저트",
+    "menu_name": "쑥절미떡케이크 1호",
+    "price": 43000.0
+  },
+  {
+    "cafe_id": "cafe-플로우디저트",
+    "menu_name": "★추석모둠6입",
+    "price": 15000.0
+  },
+  {
+    "cafe_id": "cafe-플로우디저트",
+    "menu_name": "★구움찰떡9구",
+    "price": 22000.0
+  },
+  {
+    "cafe_id": "cafe-플로우디저트",
+    "menu_name": "★모나카 6구상자(18개입)",
+    "price": 27000.0
+  },
+  {
+    "cafe_id": "cafe-플로우디저트",
+    "menu_name": "★모나카 9구상자(28개입)",
+    "price": 41000.0
+  },
+  {
+    "cafe_id": "cafe-플로우디저트",
+    "menu_name": "100%예약제로 운영(매장상시오픈x)",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-플로우디저트",
+    "menu_name": "단호박떡케이크 1호",
+    "price": 43000.0
+  },
+  {
+    "cafe_id": "cafe-플로우디저트",
+    "menu_name": "흑임자떡케이크 1호",
+    "price": 43000.0
+  },
+  {
+    "cafe_id": "cafe-플로우디저트",
+    "menu_name": "고구마떡케이크 1호",
+    "price": 43000.0
+  },
+  {
+    "cafe_id": "cafe-플로우디저트",
+    "menu_name": "오레오떡케이크 1호",
+    "price": 43000.0
+  },
+  {
+    "cafe_id": "cafe-플로우디저트",
+    "menu_name": "조각모둠4구 (택 2종)",
+    "price": 34000.0
+  },
+  {
+    "cafe_id": "cafe-플로우디저트",
+    "menu_name": "조각모둠6구(택3종)",
+    "price": 51000.0
+  },
+  {
+    "cafe_id": "cafe-플로우디저트",
+    "menu_name": "떡케이크(미니사이즈)",
+    "price": 27000.0
+  },
+  {
+    "cafe_id": "cafe-플로우디저트",
+    "menu_name": "떡케이크(2호사이즈)",
+    "price": 61000.0
+  },
+  {
+    "cafe_id": "cafe-플로우디저트",
+    "menu_name": "스마일견과칩세트",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-컴포즈커피나주빛가람그린점",
+    "menu_name": "아메리카노",
+    "price": 1500.0
+  },
+  {
+    "cafe_id": "cafe-스윗데이즈",
+    "menu_name": "명란감자소금빵",
+    "price": 5500.0
+  },
+  {
+    "cafe_id": "cafe-스윗데이즈",
+    "menu_name": "크랙소금빵",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-스윗데이즈",
+    "menu_name": "레몬마들렌",
+    "price": 2300.0
+  },
+  {
+    "cafe_id": "cafe-스윗데이즈",
+    "menu_name": "르뱅쿠키",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-스윗데이즈",
+    "menu_name": "아몬드더블크림라떼(아이스만)",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-스윗데이즈",
+    "menu_name": "잠봉소금빵",
+    "price": 6500.0
+  },
+  {
+    "cafe_id": "cafe-스윗데이즈",
+    "menu_name": "반미소금빵",
+    "price": 7000.0
+  },
+  {
+    "cafe_id": "cafe-스윗데이즈",
+    "menu_name": "밤휘닝시에",
+    "price": 2800.0
+  },
+  {
+    "cafe_id": "cafe-스윗데이즈",
+    "menu_name": "버터쿠키(3pcs)",
+    "price": 2000.0
+  },
+  {
+    "cafe_id": "cafe-스윗데이즈",
+    "menu_name": "젠틀밀크티(only Ice)",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-스윗데이즈",
+    "menu_name": "빅토리아케이크(조각)",
+    "price": 6500.0
+  },
+  {
+    "cafe_id": "cafe-스윗데이즈",
+    "menu_name": "카페라떼(Hot/Ice)",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-스윗데이즈",
+    "menu_name": "플레인스콘",
+    "price": 3000.0
+  },
+  {
+    "cafe_id": "cafe-스윗데이즈",
+    "menu_name": "솔티카라멜휘낭시에",
+    "price": 2300.0
+  },
+  {
+    "cafe_id": "cafe-스윗데이즈",
+    "menu_name": "아메리카노(Hot/Ice)",
+    "price": 3500.0
+  },
+  {
+    "cafe_id": "cafe-메종드나주",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-커피수혈",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-소소카롱",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-공감",
+    "menu_name": "카푸치노",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-공감",
+    "menu_name": "체리에이드",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-공감",
+    "menu_name": "하와이언스무디",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-공감",
+    "menu_name": "베리베리패션후르츠에이드",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-공감",
+    "menu_name": "카페모카",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-공감",
+    "menu_name": "수제 대추차. 생강차",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-공감",
+    "menu_name": "레몬에이드",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-공감",
+    "menu_name": "자몽에이드",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-공감",
+    "menu_name": "카푸치노",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-공감",
+    "menu_name": "찰붕어빵(팥,슈크림,피자,호떡)외",
+    "price": 1000.0
+  },
+  {
+    "cafe_id": "cafe-공감",
+    "menu_name": "요거트스무디(딸기,망고,블루베리)",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-공감",
+    "menu_name": "아메리카노",
+    "price": 3000.0
+  },
+  {
+    "cafe_id": "cafe-공감",
+    "menu_name": "고구마라떼",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-공감",
+    "menu_name": "자바칩푸라푸치노",
+    "price": 5500.0
+  },
+  {
+    "cafe_id": "cafe-공감",
+    "menu_name": "바닐라라떼",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-라스또리아",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-무인이네24",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-잇샐러브",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-카페영업중",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-하나이앤지",
+    "menu_name": "메뉴 정보 없음",
+    "price": Null
+  },
+  {
+    "cafe_id": "cafe-다도로60",
+    "menu_name": "카트체험권 1회 (Off Road)",
+    "price": 30000.0
+  },
+  {
+    "cafe_id": "cafe-다도로60",
+    "menu_name": "카트체험권 1회 (On Road)",
+    "price": 25000.0
+  },
+  {
+    "cafe_id": "cafe-다도로60",
+    "menu_name": "돈까스",
+    "price": 13900.0
+  },
+  {
+    "cafe_id": "cafe-다도로60",
+    "menu_name": "새우볶음밥",
+    "price": 12900.0
+  },
+  {
+    "cafe_id": "cafe-다도로60",
+    "menu_name": "소고기볶음밥",
+    "price": 13900.0
+  },
+  {
+    "cafe_id": "cafe-다도로60",
+    "menu_name": "아메리카노",
+    "price": 5300.0
+  },
+  {
+    "cafe_id": "cafe-다도로60",
+    "menu_name": "카페라떼",
+    "price": 6300.0
+  },
+  {
+    "cafe_id": "cafe-다도로60",
+    "menu_name": "바닐라라떼",
+    "price": 6300.0
+  },
+  {
+    "cafe_id": "cafe-다도로60",
+    "menu_name": "헤이즐넛라떼",
+    "price": 6300.0
+  },
+  {
+    "cafe_id": "cafe-다도로60",
+    "menu_name": "카라멜마끼아또",
+    "price": 6300.0
+  },
+  {
+    "cafe_id": "cafe-다도로60",
+    "menu_name": "연유라떼",
+    "price": 6300.0
+  },
+  {
+    "cafe_id": "cafe-다도로60",
+    "menu_name": "카페모카",
+    "price": 6300.0
+  },
+  {
+    "cafe_id": "cafe-다도로60",
+    "menu_name": "카푸치노",
+    "price": 6300.0
+  },
+  {
+    "cafe_id": "cafe-다도로60",
+    "menu_name": "아이스초코",
+    "price": 6800.0
+  },
+  {
+    "cafe_id": "cafe-다도로60",
+    "menu_name": "쿠키프라푸치노",
+    "price": 7800.0
+  },
+  {
+    "cafe_id": "cafe-미니별관",
+    "menu_name": "안동 찐 사과(에이드)",
+    "price": 4900.0
+  },
+  {
+    "cafe_id": "cafe-미니별관",
+    "menu_name": "안동 찐 사과 (스무디)",
+    "price": 4900.0
+  },
+  {
+    "cafe_id": "cafe-미니별관",
+    "menu_name": "안동 찐 사과 (tea)",
+    "price": 4000.0
+  },
+  {
+    "cafe_id": "cafe-미니별관",
+    "menu_name": "땅콩빵",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-미니별관",
+    "menu_name": "쑥 미숫가루 스무디",
+    "price": 6000.0
+  },
+  {
+    "cafe_id": "cafe-미니별관",
+    "menu_name": "합천 밤라떼 아이스",
+    "price": 5000.0
+  },
+  {
+    "cafe_id": "cafe-미니별관",
+    "menu_name": "컵과일",
+    "price": 4500.0
+  },
+  {
+    "cafe_id": "cafe-미니별관",
+    "menu_name": "아메리카노",
+    "price": 3000.0
+  },
+  {
+    "cafe_id": "cafe-미니별관",
+    "menu_name": "에스프레소",
+    "price": 3000.0
+  },
+  {
+    "cafe_id": "cafe-미니별관",
+    "menu_name": "아포가토",
+    "price": 5500.0
+  },
+  {
+    "cafe_id": "cafe-미니별관",
+    "menu_name": "말차라떼",
+    "price": 5500.0
+  },
+  {
+    "cafe_id": "cafe-미니별관",
+    "menu_name": "레몬에이드",
+    "price": 5500.0
+  },
+  {
+    "cafe_id": "cafe-미니별관",
+    "menu_name": "자몽에이드",
+    "price": 5500.0
+  }
+]

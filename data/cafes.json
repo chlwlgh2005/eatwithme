@@ -1,0 +1,479 @@
+[
+  {
+    "id": "cafe-시도시도",
+    "name": "시도시도",
+    "address": "전남 나주시 교육길 13 G동 1층 112호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-인스틸",
+    "name": "인스틸",
+    "address": "전남 나주시 상야1길 8 토담휴로스2차 102호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-gt커피나주혁신점",
+    "name": "GT커피 나주혁신점",
+    "address": "전남 나주시 우정로 56 1동 1층 에이125호, 126호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-헤일로로스터스2nd",
+    "name": "헤일로 로스터스 2nd",
+    "address": "전남 나주시 우정로 72 더클래스빌딩 139,140,141호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-던킨나주혁신점",
+    "name": "던킨 나주혁신점",
+    "address": "전남 나주시 전력로 2",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-심할머니안흥찐빵만두나주혁신점",
+    "name": "심할머니안흥찐빵만두 나주혁신점",
+    "address": "전남 나주시 문화로 194 1층 104호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-유기농빵비스토리",
+    "name": "유기농빵 비스토리",
+    "address": "전남 나주시 그린로 379 포레루체오피스텔 103호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-몽파리",
+    "name": "몽파리",
+    "address": "전남 나주시 우정로 72 더클래스빌딩 A동 114호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-에브리원카페",
+    "name": "에브리원 카페",
+    "address": "전남 나주시 배멧1길 50 111,112호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-나주커피나주혁신점",
+    "name": "나주커피 나주혁신점",
+    "address": "전남 나주시 그린로 357 110호, 111호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-에그카페빛가람점",
+    "name": "에그카페 빛가람점",
+    "address": "전남 나주시 우정로 72 더클래스빌딩",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": false,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-가람카페",
+    "name": "가람 카페",
+    "address": "전남 나주시 문화로 230 114호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-어컵오브어데이",
+    "name": "어컵오브어데이",
+    "address": "전남 나주시 우정로 56 토담리치타워 B동 1층 108호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-더블랑뜨",
+    "name": "더블랑뜨",
+    "address": "전남 나주시 중야2길 29",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-뮤직온에어",
+    "name": "뮤직온에어",
+    "address": "전남 나주시 배멧1길 26 203호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": false,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-달쥬프룻",
+    "name": "달쥬프룻",
+    "address": "전남 나주시 상야4길 16-16 104호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-봄봄전남나주혁신점",
+    "name": "봄봄 전남나주혁신점",
+    "address": "전남 나주시 상야1길 8 106호(빛가람동, 토담휴로스2차)",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-하이그릭",
+    "name": "하이그릭",
+    "address": "전남 나주시 빛가람로 679 110호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-컴포즈커피나주혁신한빛로점",
+    "name": "컴포즈커피 나주혁신한빛로점",
+    "address": "전남 나주시 한빛로 41 1층",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-awesome",
+    "name": "AWESOME",
+    "address": "전남 나주시 우정로 72 1동 165호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": false,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-카페소감나주미술관",
+    "name": "카페소감 & 나주미술관",
+    "address": "전남 나주시 산포면 예림길 21-5",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-소로커피로스터스",
+    "name": "소로 커피로스터스",
+    "address": "전남 나주시 석전2길 64-2 1층",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-베즐리한전본사점",
+    "name": "베즐리 한전본사점",
+    "address": "전남 나주시 전력로 55 지하1층",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": false,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-즐겨찾기과일가게",
+    "name": "즐겨찾기과일가게",
+    "address": "전남 나주시 그린로 229 그린타워 1층",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-파리바게뜨나주빛가람점",
+    "name": "파리바게뜨 나주빛가람점",
+    "address": "전남 나주시 월정1길 41 .",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": false,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-라온스터디카페나주빛가람점",
+    "name": "라온스터디카페 나주빛가람점",
+    "address": "전남 나주시 한빛로 41 4층 401호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-샘하우스",
+    "name": "샘하우스",
+    "address": "전남 나주시 상야4길 21",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-헤일로로스터스스마트파크점",
+    "name": "헤일로 로스터스 스마트파크점",
+    "address": "전남 나주시 교육길 13 G동 106호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-헤이키커피나주혁신점",
+    "name": "헤이키커피 나주혁신점",
+    "address": "전남 나주시 석전1길 5 1층",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-켈리토스트카페나주혁신도시점",
+    "name": "켈리토스트카페 나주혁신도시점",
+    "address": "전남 나주시 우정로 10 나동 D-103호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-케이크좋아해",
+    "name": "케이크좋아해",
+    "address": "전남 나주시 월정1길 10 106호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-데이앤나잇2nd",
+    "name": "데이앤나잇 2nd",
+    "address": "전남 나주시 산포면 예림길 20",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-쥬땜므마담",
+    "name": "쥬땜므마담",
+    "address": "전남 나주시 교육길 13 스마트파크지식산업센터 G동 301호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-이름없음",
+    "name": "이름 없음",
+    "address": "주소 없음",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": false,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-비바모던",
+    "name": "비바 모던",
+    "address": "전남 나주시 도민길 24-42 1층",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-호수로김밥토스트커피",
+    "name": "호수로김밥&토스트커피",
+    "address": "전남 나주시 호수로 54 105호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-나우커피나주혁신점",
+    "name": "나우커피 나주혁신점",
+    "address": "전남 나주시 그린로 325 부영프라자 1층 104호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-파스쿠찌나주빚가람점",
+    "name": "파스쿠찌 나주빚가람점",
+    "address": "전남 나주시 그린로 193 (빛가람동)",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": false,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-릴케의정원",
+    "name": "릴케의 정원",
+    "address": "전남 나주시 황동2길 4",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-플로우디저트",
+    "name": "플로우 디저트",
+    "address": "전남 나주시 호수로 70 플로우 디저트",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-컴포즈커피나주빛가람그린점",
+    "name": "컴포즈커피 나주빛가람그린점",
+    "address": "전남 나주시 그린로 195",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-스윗데이즈",
+    "name": "스윗데이즈",
+    "address": "전남 나주시 문화로 81 토담휴로스센트럴타워 123호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-메종드나주",
+    "name": "메종드 나주",
+    "address": "전남 나주시 쌍산3길 41 1층",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": false,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-커피수혈",
+    "name": "커피수혈",
+    "address": "전남 나주시 황동1길 71 1층",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-소소카롱",
+    "name": "소소카롱",
+    "address": "전남 나주시 월정1길 30 대광로제비앙상가 2동 119호",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-공감",
+    "name": "공감",
+    "address": "전남 나주시 산포면 산포로 348 뉴혁신카 2층(산포전집옆)",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-라스또리아",
+    "name": "라스또리아",
+    "address": "전남 나주시 황동1길 4-85 라스또리아",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-무인이네24",
+    "name": "무인이네24",
+    "address": "전남 나주시 중야1길 40",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-잇샐러브",
+    "name": "잇 샐러브",
+    "address": "전남 나주시 석전1길 15",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": false,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-카페영업중",
+    "name": "카페영업중",
+    "address": "전남 나주시 산포면 매화1길 27",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": false,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-하나이앤지",
+    "name": "하나이앤지",
+    "address": "전남 나주시 산포면 산포로 428 1층",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": false,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-다도로60",
+    "name": "다도로60",
+    "address": "전남 나주시 다도면 다도로 60",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  },
+  {
+    "id": "cafe-미니별관",
+    "name": "미니별관",
+    "address": "전남 나주시 금천면 금영로 948 1층",
+    "lat": null,
+    "lng": null,
+    "accepts_local_gift_card": true,
+    "has_discount": false
+  }
+]

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="찾아가람 - 빛가람동 카페별 정보 페이지">
+  <title>찾아가람 - 카페별 보기</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="main-content cafe-main">
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-title">카페별 보기</h1>
+        <p class="page-subtitle">
+          빛가람동 카페를 한 곳씩 살펴보며 대표 메뉴와 특징을 확인해보세요.
+        </p>
+      </div>
+    </section>
+
+    <section class="cafe-section">
+      <div class="container">
+        <div class="cafe-grid">
+          <article class="cafe-card">
+            <header class="cafe-card-header">
+              <h2 class="cafe-card-title">시도시도</h2>
+              <p class="cafe-card-address">전남 나주시 교육길 13 G동 1층 112호</p>
+              <div class="cafe-card-badges">
+                <span class="badge-modern badge-gift"><span class="badge-icon">🎫</span>지역상품권</span>
+              </div>
+            </header>
+            <section class="cafe-card-body">
+              <h3 class="cafe-card-subtitle">대표 메뉴</h3>
+              <ul class="cafe-menu-list">
+                <li class="cafe-menu-item">
+                  <span class="cafe-menu-name">스페셜티 라떼</span>
+                  <span class="cafe-menu-price">₩4,500</span>
+                </li>
+                <li class="cafe-menu-item">
+                  <span class="cafe-menu-name">소금키</span>
+                  <span class="cafe-menu-price">₩5,000</span>
+                </li>
+                <li class="cafe-menu-item">
+                  <span class="cafe-menu-name">우유 소금빵</span>
+                  <span class="cafe-menu-price">₩4,000</span>
+                </li>
+              </ul>
+              <p class="cafe-card-note">
+                더 많은 메뉴는 메뉴 검색 페이지에서 확인하실 수 있습니다.
+              </p>
+            </section>
+            <footer class="cafe-card-footer">
+              <a href="index.html" class="btn-modern btn-modern-secondary btn-small">
+                이 카페 메뉴 검색하기
+              </a>
+            </footer>
+          </article>
+
+          <article class="cafe-card cafe-card-muted">
+            <header class="cafe-card-header">
+              <h2 class="cafe-card-title">다른 카페들</h2>
+              <p class="cafe-card-address">GT커피, 헤일로로스터스, 나주커피, 플로우디저트 등</p>
+            </header>
+            <section class="cafe-card-body">
+              <p class="cafe-card-note">
+                현재 버전에서는 카페별 상세 페이지는 요약 형태로 제공되며,<br>
+                개별 카페의 전체 메뉴와 가격은 <strong>메뉴 검색</strong>에서 확인하실 수 있습니다.
+              </p>
+              <p class="cafe-card-note">
+                향후 버전에서는 각 카페별 상세 페이지와 실제 지도 연동 기능이 추가될 예정입니다.
+              </p>
+            </section>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="layout.js"></script>
+</body>
+</html>
+
+

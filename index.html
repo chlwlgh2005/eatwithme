@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="나주 빛가람동 메뉴 검색 및 비교 서비스">
+  <title>찾아가람 - 메뉴 검색</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Hero Search Section -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="search-hero">
+          <div class="search-wrapper">
+            <span class="search-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.35-4.35"></path>
+              </svg>
+            </span>
+            <input 
+              type="text" 
+              id="search-input" 
+              class="search-input-hero" 
+              placeholder="메뉴를 검색하세요 (예: 아메리카노)"
+              aria-label="메뉴 검색"
+            >
+            <button id="search-button" class="search-btn-hero" aria-label="검색">검색</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="content-section">
+      <div class="container">
+        <!-- Sort Controls -->
+        <div class="sort-bar">
+          <label for="sort-select" class="sort-label">정렬</label>
+          <select id="sort-select" class="sort-select-modern" aria-label="결과 정렬">
+            <option value="distance">거리순 (가까운 순)</option>
+            <option value="price">가격순 (낮은 순)</option>
+            <option value="popularity">인기순 (좋아요 많은 순)</option>
+            <option value="alphabetical">가나다순</option>
+          </select>
+        </div>
+
+        <!-- Results Grid -->
+        <div id="results-container" class="results-grid" role="region" aria-label="검색 결과">
+          <!-- Results will be dynamically inserted here -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Auth Modal -->
+  <div id="auth-modal" class="auth-modal" role="dialog" aria-labelledby="auth-mode-text" aria-hidden="true">
+    <div class="auth-modal-backdrop"></div>
+    <div class="auth-modal-content">
+      <button class="auth-modal-close" aria-label="모달 닫기">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="auth-modal-header">
+        <h2 id="auth-mode-text" class="auth-modal-title">로그인</h2>
+        <p class="auth-modal-subtitle">찾아가람에 오신 것을 환영합니다</p>
+      </div>
+      <form class="auth-form" onsubmit="event.preventDefault();">
+        <div class="form-group">
+          <label for="auth-email" class="form-label">이메일</label>
+          <input 
+            type="email" 
+            id="auth-email" 
+            class="form-input-modern" 
+            required
+            autocomplete="email"
+            aria-required="true"
+            placeholder="이메일을 입력하세요"
+          >
+        </div>
+        <div class="form-group">
+          <label for="auth-password" class="form-label">비밀번호</label>
+          <input 
+            type="password" 
+            id="auth-password" 
+            class="form-input-modern" 
+            required
+            autocomplete="current-password"
+            aria-required="true"
+            placeholder="비밀번호를 입력하세요"
+          >
+        </div>
+        <div id="auth-error" class="auth-error-modern" role="alert" aria-live="polite"></div>
+        <button type="submit" id="auth-submit-button" class="btn-modern btn-modern-primary btn-modern-block">로그인</button>
+        <button type="button" id="auth-toggle-mode" class="btn-modern btn-modern-link" data-mode="signup">
+          계정이 없으신가요? <strong>회원가입</strong>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <!-- Scripts -->
+  <script src="layout.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
